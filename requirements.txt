@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain-openai
+openai
+google-api-python-client
+google-auth 
+google-auth-oauthlib
+gspread
+twilio
+python-multipart
